@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+docs
+mkdocs.yml
+package.json
+package-lock.json
+README.md
+theme
+.DS_Store
+*.md
+!site/**
